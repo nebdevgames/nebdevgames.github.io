@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pong | NEBDEV</title><meta name="description" content="Pong de NEBDEV para jugar en el navegador.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="../../assets/nebdev.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="../../css/style.css"></head>
+<body><header id="site-header"></header><main id="main">
+<div class="pagehead"><h1>PONG</h1><p>Vos (izquierda) vs CPU. Controles: W/S o flechas. Primer a 7.</p></div>
+<h2 class="sr">Pong</h2>
+<section class="panel" aria-labelledby="pong-title">
+  <h2 id="pong-title">PONG</h2>
+  <div class="game-wrap">
+    <canvas id="game" width="480" height="320" aria-label="Pong, minijuego"></canvas>
+    <div class="game-hud">
+      <span>Vos: <b id="pScore">0</b></span>
+      <span>CPU: <b id="cScore">0</b></span>
+    </div>
+    <div class="game-actions">
+      <a class="px-btn sm" href="../index.html" data-sfx>VOLVER</a>
+      <button class="px-btn sm" id="start" type="button">JUGAR</button>
+      <button class="px-btn sm" id="pause" type="button" disabled>PAUSA</button>
+    </div>
+    <p id="msg" class="game-msg" aria-live="polite"></p>
+  </div>
+</section>
+</main><footer id="site-footer"></footer>
+<script src="../../js/data.js"></script><script src="../../js/main.js"></script><script src="../../js/pong.js"></script></body></html>
